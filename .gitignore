@@ -1,0 +1,14 @@
+# .env и база — локальные секреты и данные
+.env
+data/
+*.db
+*.db-wal
+*.db-shm
+
+# зависимости и мусор
+.deps/
+.pip-tmp/
+.test-tmp/
+__pycache__/
+*.pyc
+.venv/

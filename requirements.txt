@@ -1,0 +1,3 @@
+aiogram>=3.13,<4
+# В Windows нет базы часовых поясов — этот пакет её приносит.
+tzdata; platform_system == "Windows"

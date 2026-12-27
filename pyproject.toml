@@ -1,0 +1,15 @@
+[project]
+name = "visage-booking-bot"
+version = "0.1.0"
+description = "Telegram-бот записи для визаж-мастера: слоты, брони, напоминания"
+requires-python = ">=3.11"
+# Единственная внешняя зависимость: всё остальное — стандартная библиотека.
+dependencies = [
+    "aiogram>=3.13,<4",
+    "tzdata; platform_system == 'Windows'",
+]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+addopts = "-q"
